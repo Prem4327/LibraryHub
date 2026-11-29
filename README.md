@@ -1,8 +1,6 @@
 # LibraryHub-
 library-management-system
 
-# Library Management System
-
 A library management system with a **PHP + MySQL web app** and a **Java console version**. Both use the same `library_db` database.
 
 ## Features
@@ -41,7 +39,7 @@ A library management system with a **PHP + MySQL web app** and a **Java console 
 3. Start Apache and MySQL from the XAMPP control panel.
 4. Open phpMyAdmin and import `database.sql`.
 5. Check the database settings in `config.php`. The XAMPP default is user `root` with no password.
-6. Open `http://localhost/library-management-system/` in your browser.
+6. Open `http://localhost/LibraryHub/` in your browser.
 
 ### Java Console App
 1. Import `database.sql` and make sure MySQL is running.
