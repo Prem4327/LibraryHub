@@ -1,4 +1,4 @@
-# LibraryHub-
+# LibraryHub
 library-management-system
 
 A library management system with a **PHP + MySQL web app** and a **Java console version**. Both use the same `library_db` database.
